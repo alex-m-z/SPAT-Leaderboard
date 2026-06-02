@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>SPAT leaderboard</title>
+    <link rel="stylesheet" href="leaderboard.css">
+</head>
+<body>
+    <h1 contenteditable="true">Leaderboard</h1>
+	<ul class="leaderboard">
+		<!-- place for persons / isotope plugin -->
+	</ul>
+	<div class="add-person-popup">
+		<div class="box">
+			<input type="text" id="rand-icon" class="random-icon" value="🦊">
+			<br>
+			<input type="text" id="nickname" size="15" placeholder="Nickname">
+			<br>
+			<label style="color:#fff; font-size: 12px; display:block; margin: 10px 0 5px;">Enter 8 Scores:</label>
+			<div class="popup-scores-grid" style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 5px; margin-bottom: 15px;">
+				<input type="number" class="sub-score-input" placeholder="A1" min="0" style="width:100%; text-align:center;">
+				<input type="number" class="sub-score-input" placeholder="A2" min="0" style="width:100%; text-align:center;">
+				<input type="number" class="sub-score-input" placeholder="A3" min="0" style="width:100%; text-align:center;">
+				<input type="number" class="sub-score-input" placeholder="A4" min="0" style="width:100%; text-align:center;">
+				<input type="number" class="sub-score-input" placeholder="B1" min="0" style="width:100%; text-align:center;">
+				<input type="number" class="sub-score-input" placeholder="B2" min="0" style="width:100%; text-align:center;">
+				<input type="number" class="sub-score-input" placeholder="B3" min="0" style="width:100%; text-align:center;">
+				<input type="number" class="sub-score-input" placeholder="B4" min="0" style="width:100%; text-align:center;">
+			</div>
+			<button class="cancel">CANCEL</button>
+			<button class="ok">OK</button>
+		</div>
+	</div>
+	<div class="edit-popup">
+		<div class="box">
+			<textarea id="tarea"></textarea>
+			<button class="cancel">CANCEL</button>
+			<button class="ok">OK</button>
+		</div>
+	</div>
+	<div class="link-popup">
+		<div class="box">
+			<textarea id="tarea-link"></textarea>
+			<button class="close">CLOSE</button>
+		</div>
+	</div>
+	
+
+	<div class="add-person">+</div>
+	<div class="edit">📋</div>
+    <div class="swap">🔄</div>
+	<div class="link">🔗</div>
+
+    <div class="swap-hint">Swap mode: select 2 players, then press 🔄 (Esc to cancel)</div>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <script src="https://unpkg.com/isotope-layout@3/dist/isotope.pkgd.min.js"></script>
+
+    <script src="leaderboard.js"></script>
+
+</body>
+
+</html>
